@@ -137,6 +137,17 @@ dd > .mini + .mini { margin-top: 4px; }
 .roles h4 { font-size: 15px; margin-bottom: 4px; }
 .roles ul { padding-left: 18px; font-size: 14px; color: var(--ink); }
 .roles li { margin: 2px 0; }
+.role-title span { margin-left: 6px; font-size: 12.5px; }
+/* before → after figures */
+.gains { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.gains li { padding: 10px 14px 11px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; }
+.g-what { display: block; color: var(--muted); font-size: 12.5px; font-weight: 500; line-height: 1.5; }
+.g-num { display: block; font-size: 17px; font-weight: 700; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.g-num i { color: var(--muted); font-style: normal; font-weight: 400; }
+.g-num b { color: var(--accent); font-weight: 900; }
+.g-how { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.g-how a { font-weight: 700; text-decoration: none; }
+.meta dd b { font-weight: 700; }
 .facts { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
 .facts span { padding: 4px 12px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 500; }
 .links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; font-weight: 500; }
@@ -233,6 +244,13 @@ dd > .mini + .mini { margin-top: 4px; }
   .roles li { margin: 1px 0; }
   .facts { margin-top: 10px; }
   .facts span { padding: 2px 10px; font-size: 12px; }
+  .meta + .role-title { padding-top: 10px; }
+  .gains { gap: 8px; }
+  .gains + .role-title { margin-top: 10px; }
+  .gains li { padding: 6px 10px 7px; break-inside: avoid; }
+  .g-what { font-size: 11px; }
+  .g-num { font-size: 14.5px; }
+  .g-how { margin-top: 1px; font-size: 10.5px; line-height: 1.45; }
   .strength, .career > li, .roles section, .certs li, .gallery li, .skills { break-inside: avoid; }
   .certs { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .certs li { padding: 12px; }

@@ -41,11 +41,18 @@
   <div class="wrap">
     <h2 class="list-title">경력사항 <span>정규직</span></h2>
     <ol class="career">
-      <li><p class="when">2026.07 - 현재<span class="co">대보에너지솔루션</span></p><p class="org">에너지 기업 · 선임</p><ul class="what"><li>사내 시스템 개발·운영</li><li>관제·실적 자동화</li><li>서버 운영</li></ul></li>
-      <li><p class="when">2024.04 - 2026.06<span class="co">대보디엑스</span></p><p class="org">IT 서비스 기업(분할 신설 법인) · 주임</p><ul class="what"><li>ERP 구축 SI</li><li>에너지 계열사 시스템 개발·연동</li></ul></li>
+      <li><p class="when">2026.07 - 현재<span class="co">대보에너지솔루션</span></p><p class="org">에너지 기업 · 선임</p><ul class="what"><li>사내 시스템 개발·운영 단독</li><li>관제·실적 자동화</li><li>서버 운영</li></ul></li>
+      <li><p class="when">2024.04 - 2026.06<span class="co">대보디엑스</span></p><p class="org">IT 서비스 기업(분할 신설 법인) · 주임</p><ul class="what"><li>ERP 구축 SI</li><li>에너지 계열사 시스템 개발·연동 <span class="nw">(2026.03~ 개발 단독)</span></li></ul></li>
       <li><p class="when">2023.12 - 2025.09<span class="co">대보정보통신</span></p><p class="org">IT 서비스 기업 · 주임</p><ul class="what"><li>ERP 구축 SI</li><li>총무 모듈 개발</li></ul></li>
     </ol>
     <p class="career-note"><span class="nw"><span class="nw">물적분할 후 프로젝트 소속 유지로</span> <span class="nw">두 법인에 동시 재적.</span></span> <span class="nw"><span class="nw">2026.07 그룹 내</span> <span class="nw">에너지 계열사로 전적.</span></span></p>
+    <h2 class="list-title">주요 개선 지표 <span>변경 전 → 후</span></h2>
+    <ul class="gains">
+      <li><span class="g-what">관제 판정 시간</span><span class="g-num"><span class="nw">4.9초</span> <span class="nw"><i>→</i> <b>0.1초</b></span></span><span class="g-how"><a href="#p1">Project 01</a> · 인버터별 중복 조회 제거</span></li>
+      <li><span class="g-what">월간 실적 취합</span><span class="g-num"><span class="nw">월 약 3시간</span> <span class="nw"><i>→</i> <b>예외 건만</b></span></span><span class="g-how"><a href="#p1">Project 01</a> · 새 유형만 담당자 확인</span></li>
+      <li><span class="g-what">서버 디스크 사용률</span><span class="g-num"><span class="nw">96%</span> <span class="nw"><i>→</i> <b>73%</b></span></span><span class="g-how"><a href="#p3">Project 03</a> · 루트 여유 6.8GB → 30GB</span></li>
+      <li><span class="g-what">2026 프로젝트 조회 발전소</span><span class="g-num"><span class="nw">53곳</span> <span class="nw"><i>→</i> <b>58곳</b></span></span><span class="g-how"><a href="#p4">Project 04</a> · 매출 전표 기준 추가</span></li>
+    </ul>
   </div>
 </section>
 
@@ -139,14 +146,22 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">발전소 운영정보 수집·관제,</span> <span class="nw">월간 실적 자동화,</span> <span class="nw">입찰공고 조회</span></dd>
           <dt>기간</dt><dd><span class="nw"><span class="nw">2026.02 - 현재</span> <span class="nw">(관제) /</span></span> <span class="nw"><span class="nw">2026.08 - 09</span> <span class="nw">(실적 자동화 개발)</span></span></dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 수집 서버 구성,</span> <span class="nw">수집·알림·화면·실적 자동화의</span> <span class="nw">설계·개발·운영 /</span> <span class="nw">사용 부서: O&amp;M 팀</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/python.svg" alt="">Python</span><span><img src="assets/icons/fastapi.svg" alt="">FastAPI<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span><span><img src="assets/icons/selenium.svg" alt="">Selenium<i class="ai" title="Claude Code·Codex로 구현">AI</i></span></dd>
           <dt>현재상태</dt><dd><span class="nw">관제·실적: O&amp;M 팀 사용 중 /</span> <span class="nw">공고 조회: 구현, RAG 구축 중</span></dd>
         </dl>
+        <p class="role-title">개선 결과</p>
+        <ul class="gains">
+          <li><span class="g-what">월간 실적 취합</span><span class="g-num"><span class="nw">월 약 3시간</span> <span class="nw"><i>→</i> <b>예외 건만</b></span></span><span class="g-how">분류 불확실·새 유형만 담당자 확인 후 저장, 나머지 자동 적재</span></li>
+          <li><span class="g-what">관제 판정 시간</span><span class="g-num"><span class="nw">4.9초</span> <span class="nw"><i>→</i> <b>0.1초</b></span></span><span class="g-how">인버터 256대마다 5만 행 재조회 → 1회 조회</span></li>
+          <li><span class="g-what">관제 화면 API 응답</span><span class="g-num"><span class="nw">10~20초</span> <span class="nw"><i>→</i> <b>0.006초</b></span></span><span class="g-how">1분 주기 사전 계산 결과 제공(시험 포트 측정)</span></li>
+          <li><span class="g-what">입찰공고 보고서 전송량</span><span class="g-num"><span class="nw">31.7MB</span> <span class="nw"><i>→</i> <b>3.7MB</b></span></span><span class="g-how">로컬 초기 로딩 7.36초 → 2초</span></li>
+        </ul>
         <p class="role-title">주요역할 및 기능</p>
         <div class="roles">
           <section><h4>1) 수집·메시징</h4><ul><li><span class="nw">모니터링 사이트</span> <span class="nw">JSON·HTML 수집·정규화,</span> <span class="nw">PostgreSQL 저장</span></li><li><span class="nw">중복 수집 방지,</span> <span class="nw">텔레그램 조회·이상 알림</span></li><li><span class="nw">장비사 데이터 직접 수신 협의,</span> <span class="nw">수신 측 준비 완료</span> <span class="nw">(장비사 서버 구축 약 6개월 후 전환)</span></li></ul></section>
           <section><h4>2) 대시보드·알림 기준</h4><ul><li><span class="nw">발전소·인버터 단위</span> <span class="nw">웹·TV 관제 화면</span></li><li><span class="nw"><span class="nw">아침 오탐 원인</span><span class="nw">(포털 1시간 갱신)</span></span> <span class="nw">확인 후 알림 시작 조정</span></li></ul></section>
-          <section><h4>3) 월간 실적 자동화</h4><ul><li><span class="nw">요청 →</span> <span class="nw">회신 분류 →</span> <span class="nw">첨부 추출·검증 →</span> <span class="nw">DB 적재</span></li><li><span class="nw">미회신 추적,</span> <span class="nw">애매한 건은 검토 상태로</span></li></ul></section>
+          <section><h4>3) 월간 실적 자동화</h4><ul><li><span class="nw">수탁사·담당자별</span> <span class="nw">양식 제각각(Excel·PDF·이미지)</span></li><li><span class="nw">요청 →</span> <span class="nw">회신 분류 →</span> <span class="nw">첨부 추출·검증 →</span> <span class="nw">DB 적재</span></li><li><span class="nw">미회신 추적,</span> <span class="nw">애매한 건은 검토 상태로</span></li></ul></section>
           <section><h4>4) 입찰공고 조회</h4><ul><li><span class="nw">나라장터·지자체 공고 수집,</span> <span class="nw">신규 사업 후보 탐색 지원</span></li><li><span class="nw">자연어 검색,</span> <span class="nw">로컬 임베딩 RAG 구축 중</span> <span class="nw">(2026.10~)</span></li></ul></section>
         </div>
       </div>
@@ -162,6 +177,7 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">기상청 일사량으로</span> <span class="nw">발전소별 추정발전량을 구하고,</span> <span class="nw">실제 발전량과 과거 성적을 비교해</span> <span class="nw">정비가 필요한 발전소 선별</span></dd>
           <dt>기간</dt><dd>2026.07</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 평가 기준 설계,</span> <span class="nw">일사량 수집·점수 계산·화면 개발</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/python.svg" alt="">Python</span><span><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span><span><b class="txt">SQL</b>SQL</span><span><b class="txt">AUD</b>AUDPlatform</span></dd>
           <dt>현재상태</dt><dd><span class="nw">평가점수: AUD 화면·텔레그램 조회 운영 중 /</span> <span class="nw">미래 발전량 예측: 계획</span></dd>
         </dl>
@@ -186,16 +202,23 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">업무 시스템과</span> <span class="nw">수집·자동화 서비스가</span> <span class="nw">함께 도는 Linux 서버 운영,</span> <span class="nw">백업 체계 구축</span></dd>
           <dt>기간</dt><dd>2025.09 - 현재</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 초기 Linux 세팅 이후</span> <span class="nw">서비스·백업·용량·패치·장애 대응 /</span> <span class="nw">초기 세팅: 동료</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/rockylinux.svg" alt="">Rocky Linux</span><span><img src="assets/icons/nginx.svg" alt="">Nginx</span><span><img src="assets/icons/linux.svg" alt="">systemd</span><span><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span><span><b class="txt">rs</b>restic<i class="ai" title="Claude Code·Codex로 구현">AI</i></span></dd>
-          <dt>현재상태</dt><dd><span class="nw">운영 중</span> <span class="nw">(초기 Linux 세팅은 동료 담당)</span></dd>
+          <dt>현재상태</dt><dd>운영 중</dd>
         </dl>
+        <p class="role-title">개선 결과</p>
+        <ul class="gains">
+          <li><span class="g-what">디스크 사용률(2026.09)</span><span class="g-num"><span class="nw">96%</span> <span class="nw"><i>→</i> <b>73%</b></span></span><span class="g-how">수동 전체 백업 사본 36개 정리</span></li>
+          <li><span class="g-what">루트 여유 공간(2026.11)</span><span class="g-num"><span class="nw">6.8GB</span> <span class="nw"><i>→</i> <b>30GB</b></span></span><span class="g-how">정리 규칙 도구 매일 실행, 원문 12.2GB 이관</span></li>
+          <li><span class="g-what">정전 뒤 서비스 복구(2026.11)</span><span class="g-num"><span class="nw">수동 실행</span> <span class="nw"><i>→</i> <b>자동 시작</b></span></span><span class="g-how">systemd 전환, 전원 복구 정책 always-on</span></li>
+        </ul>
         <p class="role-title">주요역할 및 기능</p>
         <div class="roles">
-          <section><h4>1) 서비스 운영</h4><ul><li><span class="nw">WEB/WAS·PostgreSQL 운영,</span> <span class="nw">외부 연동용 Nginx 리버스 프록시</span></li><li><span class="nw">systemd 자동 재시작,</span> <span class="nw">SELinux·방화벽 설정 정리</span></li></ul></section>
-          <section><h4>2) 백업 구축</h4><ul><li><span class="nw">restic 암호화 증분 백업</span> <span class="nw">(매일 새벽, 클라우드 저장소)</span></li><li><span class="nw">DB 덤프 재다운로드 대조,</span> <span class="nw">실패 시 메일,</span> <span class="nw">복원 시험</span></li></ul></section>
-          <section><h4>3) 백업 재점검</h4><ul><li><span class="nw">로그·저장소·디스크 대조로</span> <span class="nw">드러나지 않던</span> <span class="nw">실패 경로와 누락 파일 발견</span></li><li>문제별 수정안 정리</li></ul></section>
+          <section><h4>1) 서비스 운영</h4><ul><li><span class="nw">WEB/WAS·PostgreSQL 운영,</span> <span class="nw">외부 연동용 Nginx 리버스 프록시</span></li><li><span class="nw">수동 실행 프로세스 systemd 전환,</span> <span class="nw">SELinux·방화벽 설정 정리</span></li></ul></section>
+          <section><h4>2) 백업 구축</h4><ul><li><span class="nw">restic 암호화 증분 백업</span> <span class="nw">(매일 새벽, 클라우드 저장소)</span></li><li><span class="nw">DB 덤프 재다운로드 대조,</span> <span class="nw">실패 시 메일,</span> <span class="nw">복원 시험(2026.08·10)</span></li></ul></section>
+          <section><h4>3) 용량 관리</h4><ul><li><span class="nw">점유 원인 확인 후</span> <span class="nw">백업 사본 정리,</span> <span class="nw">정리 규칙 도구 매일 실행</span></li><li><span class="nw">입찰 원문 173,595개(12.2GB)</span> <span class="nw">데이터 영역 이관,</span> <span class="nw">체크섬 전수 대조</span></li></ul></section>
+          <section><h4>4) 보안 패치·장애 대응</h4><ul><li><span class="nw">PostgreSQL 16.16·Nginx 업데이트,</span> <span class="nw">Tomcat 9 교체(2026.11),</span> <span class="nw">업무 기능 직접 확인</span></li><li><span class="nw">장애 3건 원인 수정:</span> <span class="nw">SELinux 실행 거부,</span> <span class="nw">메일 수신 차단 규칙,</span> <span class="nw">야간 백업 권한</span></li></ul></section>
         </div>
-        <p class="facts"><span>디스크 사용률 96% → 73%</span><span>systemd 자동 재시작</span><span>복원 시험·재점검</span></p>
       </div>
     </article>
 
@@ -209,9 +232,15 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">물적분할 뒤 엑셀로 따로 모으던</span> <span class="nw">영업·계약·수주 실적과</span> <span class="nw">발전소 자료를</span> <span class="nw">한 업무시스템에서 연결</span></dd>
           <dt>기간</dt><dd>2025.09 - 현재</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>2026.03~ 개발 1인,</b></span> <span class="nw">2026.05~ 요구 정리·일정·기술 판단 포함 /</span> <span class="nw">플랫폼 설치: 공급사</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><b class="txt">AUD</b>AUDPlatform(상용 BI 플랫폼)</span><span><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span><span><b class="txt">SQL</b>SQL</span><span><img src="assets/icons/python.svg" alt="">Python<i class="ai" title="Claude Code·Codex로 구현">AI</i></span></dd>
           <dt>현재상태</dt><dd><span class="nw">기능 개발·운영 /</span> <span class="nw">수주·주간회의 정착,</span> <span class="nw">발전소·프로젝트·매출 연결 진행 중</span></dd>
         </dl>
+        <p class="role-title">개선 결과 <span>2026.10 점검, 발전소 93곳 대상</span></p>
+        <ul class="gains">
+          <li><span class="g-what">2026 프로젝트 조회 발전소</span><span class="g-num"><span class="nw">53곳</span> <span class="nw"><i>→</i> <b>58곳</b></span></span><span class="g-how">이전 연도 코드로 매출 받는 8곳 확인, 매출 전표 기준 추가</span></li>
+          <li><span class="g-what">조회 누락 발전소</span><span class="g-num"><span class="nw">40곳</span> <span class="nw"><i>→</i> <b>35곳</b></span></span><span class="g-how">매출 기준 반영 후 남은 곳 계약 확인·연결 중</span></li>
+        </ul>
         <p class="role-title">주요역할 및 기능</p>
         <div class="roles">
           <section><h4>1) 영업 → 수주 흐름</h4><ul><li><span class="nw">사업기회 → 계약 → 프로젝트 →</span> <span class="nw">수주 실적 관계·상태 전이 설계</span></li><li><span class="nw">계약 등록·삭제를 DB 트리거로</span> <span class="nw">진행상태에 반영,</span> <span class="nw">계약 없는 프로젝트는</span> <span class="nw">참조 제약으로 차단</span></li></ul></section>
@@ -219,7 +248,6 @@
           <section><h4>3) 매출 기준 보정</h4><ul><li><span class="nw">이전 연도 프로젝트 코드로</span> <span class="nw">2026년 매출을 받는 발전소 8곳 확인,</span> <span class="nw">매출 전표 기준을 조회에 추가</span> <span class="nw">(53 → 58곳)</span></li><li><span class="nw">전표 원본 → 집계 → 화면 단계로</span> <span class="nw">매출 실적 미반영 원인 추적</span></li></ul></section>
           <section><h4>4) 주간회의·공통 기준</h4><ul><li><span class="nw">자동저장·버전·확정본,</span> <span class="nw">구역별 편집 잠금</span></li><li><span class="nw">공공데이터 공통표준 기반</span> <span class="nw">표준 사전·명명 규칙·DDL 도구</span></li></ul></section>
         </div>
-        <p class="facts"><span>발전소 93곳 대조</span><span>2026 조회 53 → 58곳</span><span>남은 35곳 계약 확인·연결 중</span></p>
       </div>
     </article>
 
@@ -233,6 +261,7 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">회사 홈페이지 내부 제작 제안·진행,</span> <span class="nw">부서 간 자료·의견 조율,</span> <span class="nw">클라우드 인프라 결정·구성,</span> <span class="nw">시안·UX와 AI 활용 구현</span></dd>
           <dt>기간</dt><dd><span class="nw">2026.08 - 현재</span> <span class="nw">(08.11 최초 제작 / 10.27 1차 버전 발표)</span></dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 제안·일정·회의 주관,</span> <span class="nw">시안·UX,</span> <span class="nw">서버·백엔드·프론트엔드 구현·테스트 /</span> <span class="nw">부서: 콘텐츠 작성,</span> <span class="nw">임원: 결정,</span> <span class="nw">네트워크 담당자: 방화벽 확인</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/react.svg" alt="">React<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/typescript.svg" alt="">TypeScript<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/vitejs.svg" alt="">vinext/Vite<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/css3.svg" alt="">CSS</span><span><b class="txt">AWS</b>AWS EC2·VPN</span><span><img src="assets/icons/nginx.svg" alt="">Nginx</span></dd>
           <dt>현재상태</dt><dd><span class="nw">2026.11 공개 /</span> <span class="nw">운영 중</span></dd>
         </dl>
@@ -256,6 +285,7 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">주소로</span> <span class="nw">필지·조례·계통·일사량·수익성을</span> <span class="nw">함께 보는</span> <span class="nw">예비 검토 도구</span></dd>
           <dt>기간</dt><dd>2026.08 - 현재</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 요구 구체화·설계·개발 /</span> <span class="nw">사업개발 담당자: 분석 순서 자문</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/python.svg" alt="">Python</span><span><img src="assets/icons/fastapi.svg" alt="">FastAPI<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><b class="txt">Sh</b>Shapely·pyproj<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/sqlite.svg" alt="">SQLite<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/javascript.svg" alt="">JavaScript</span></dd>
           <dt>현재상태</dt><dd><span class="nw">개발 중 /</span> <span class="nw">인허가·투자 판단 전 단계의</span> <span class="nw">예비 검토용</span></dd>
         </dl>
@@ -278,6 +308,7 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">강원랜드 차세대 ERP</span> <span class="nw">총무 모듈 구축(SI)</span></dd>
           <dt>기간</dt><dd>2024.03 - 2025.09</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>총무 모듈 6명 중 1명</b> · 총무·연구과제 모듈</span> <span class="nw">분석·설계·개발·테스트,</span> <span class="nw">출입통제 연동 프로시저</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/java.svg" alt="">Java</span><span><img src="assets/icons/spring.svg" alt="">Spring Boot</span><span><img src="assets/icons/oracle.svg" alt="">Oracle</span></dd>
           <dt>현재상태</dt><dd>2025.09 참여 종료</dd>
         </dl>
@@ -302,6 +333,7 @@
         <dl class="meta">
           <dt>사업내용</dt><dd><span class="nw">여러 코딩 에이전트의</span> <span class="nw">작업 상태를 모아 보는</span> <span class="nw">개인 데스크톱 앱</span></dd>
           <dt>기간</dt><dd>2026.09 - 현재</dd>
+          <dt>담당범위</dt><dd><span class="nw"><b>1인</b> · 기획·설계·구현·배포</span></dd>
           <dt>기술스택</dt><dd class="mini"><span><img src="assets/icons/rust.svg" alt="">Rust<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><b class="txt">W</b>Win32<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/sqlite.svg" alt="">JSONL/SQLite<i class="ai" title="Claude Code·Codex로 구현">AI</i></span><span><img src="assets/icons/githubactions.svg" alt="">GitHub Actions<i class="ai" title="Claude Code·Codex로 구현">AI</i></span></dd>
           <dt>현재상태</dt><dd><span class="nw">Windows v0.2.1 공개 배포 /</span> <span class="nw">후속 기능 개발·유지관리</span></dd>
         </dl>
